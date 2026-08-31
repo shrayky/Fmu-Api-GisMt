@@ -18,9 +18,6 @@ public static class GisMtCisExtractor
         "cis", "cis_list", "cises", "cisesList", "uit_code", "uitCode", "ki", "km", "codes", "code"
     };
 
-    /// <summary>
-    /// Извлекает уникальные КИ из ответа doc/info.
-    /// </summary>
     public static List<string> Extract(GisMtDocInfoResponse document)
     {
         var result = new HashSet<string>(StringComparer.Ordinal);

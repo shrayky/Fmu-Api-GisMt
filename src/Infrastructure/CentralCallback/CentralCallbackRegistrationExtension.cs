@@ -9,9 +9,6 @@ public static class CentralCallbackRegistrationExtension
 {
     public const string HttpClientName = "CentralCallback";
 
-    /// <summary>
-    /// Регистрирует HTTP-клиент callback в fmu-api-central.
-    /// </summary>
     public static IServiceCollection AddCentralCallbackServices(this IServiceCollection services)
     {
         services.AddAutoRegisteredServices([Assembly.GetExecutingAssembly()]);

@@ -19,9 +19,6 @@ public class GisMtDocumentsSyncService(
     IGisMtCisInfoLoader cisInfoLoader,
     IGisMtCallbackClient callbackClient) : IGisMtDocumentsSyncService
 {
-    /// <summary>
-    /// Загружает входящие документы за период и отправляет их в Central.
-    /// </summary>
     public async Task<Result> Sync(GisMtOperationJob job, CancellationToken cancellationToken = default)
     {
         var errors = new List<string>();

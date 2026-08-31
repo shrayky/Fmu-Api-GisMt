@@ -1,13 +1,12 @@
 ﻿using CSharpFunctionalExtensions;
 
-namespace Domain.Configuration.Interfaces
+namespace Domain.Configuration.Interfaces;
+
+public interface IConfigurationFileManager
 {
-    public interface IConfigurationFileManager
-    {
-        Task<Result<Parameters>> LoadConfiguration();
-        Task SaveConfiguration(Parameters parameters);
-        Task CreateBackup(Parameters parameters);
-        Task<Result<Parameters>> RestoreFromBackup();
-        bool ConfigurationExists();
-    }
+    Task<Result<Parameters>> LoadConfiguration();
+    Task SaveConfiguration(Parameters parameters);
+    Task CreateBackup(Parameters parameters);
+    Task<Result<Parameters>> RestoreFromBackup();
+    bool ConfigurationExists();
 }

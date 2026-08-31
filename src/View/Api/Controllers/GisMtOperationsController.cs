@@ -9,23 +9,14 @@ namespace Api.Controllers;
 [ApiController]
 public class GisMtOperationsController(IGisMtOperationQueue queue) : ControllerBase
 {
-    /// <summary>
-    /// Ставит в очередь загрузку товарных групп организации.
-    /// </summary>
     [HttpPost("product-groups")]
     public Task<IActionResult> ProductGroups([FromBody] GisMtOperationRequest request, CancellationToken cancellationToken)
         => Enqueue(GisMtOperationKind.ProductGroups, request, cancellationToken);
 
-    /// <summary>
-    /// Ставит в очередь загрузку остатков марок.
-    /// </summary>
     [HttpPost("stock")]
     public Task<IActionResult> Stock([FromBody] GisMtOperationRequest request, CancellationToken cancellationToken)
         => Enqueue(GisMtOperationKind.Stock, request, cancellationToken);
 
-    /// <summary>
-    /// Ставит в очередь синхронизацию входящих документов.
-    /// </summary>
     [HttpPost("documents")]
     public Task<IActionResult> Documents([FromBody] GisMtOperationRequest request, CancellationToken cancellationToken)
         => Enqueue(GisMtOperationKind.Documents, request, cancellationToken);

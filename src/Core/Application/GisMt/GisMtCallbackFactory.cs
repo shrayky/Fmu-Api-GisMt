@@ -8,9 +8,6 @@ namespace Application.GisMt;
 /// </summary>
 internal static class GisMtCallbackFactory
 {
-    /// <summary>
-    /// Пакет с товарными группами.
-    /// </summary>
     public static GisMtCallbackPayload ProductGroups(
         string inn,
         IReadOnlyList<string> groups,
@@ -25,9 +22,6 @@ internal static class GisMtCallbackFactory
             Errors = errors?.ToList() ?? []
         };
 
-    /// <summary>
-    /// Пакет с пачкой марок.
-    /// </summary>
     public static GisMtCallbackPayload Marks(
         string inn,
         string operation,
@@ -41,9 +35,6 @@ internal static class GisMtCallbackFactory
             Marks = marks.ToList()
         };
 
-    /// <summary>
-    /// Пакет с документом и его марками.
-    /// </summary>
     public static GisMtCallbackPayload Document(
         string inn,
         GisMtDocumentDto document,
@@ -56,10 +47,7 @@ internal static class GisMtCallbackFactory
             Document = document,
             Marks = marks.ToList()
         };
-
-    /// <summary>
-    /// Финальный пакет операции.
-    /// </summary>
+    
     public static GisMtCallbackPayload Final(
         string inn,
         string operation,

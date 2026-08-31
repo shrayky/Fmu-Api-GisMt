@@ -23,9 +23,6 @@ public class GisMtStockLoadService(
     private const string IntroducedStatus = "INTRODUCED";
     private const string StockSourceId = "stock";
 
-    /// <summary>
-    /// Загружает марки со статусом INTRODUCED и отправляет пачками в Central.
-    /// </summary>
     public async Task<Result> Load(GisMtOperationJob job, CancellationToken cancellationToken = default)
     {
         var errors = new List<string>();

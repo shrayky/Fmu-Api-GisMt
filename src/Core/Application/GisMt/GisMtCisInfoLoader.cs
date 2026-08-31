@@ -15,9 +15,6 @@ public class GisMtCisInfoLoader(IGisMtCisesClient cisesClient) : IGisMtCisInfoLo
 {
     public const int BatchSize = 1000;
 
-    /// <summary>
-    /// Запрашивает cises/info пачками и возвращает DTO марок.
-    /// </summary>
     public async Task<Result<List<GisMtMarkDto>>> LoadMarks(
         string token,
         string productGroup,

@@ -1,12 +1,11 @@
 ﻿using CSharpFunctionalExtensions;
 
-namespace Domain.Configuration.Interfaces
+namespace Domain.Configuration.Interfaces;
+
+public interface IConfigurationCacheManager
 {
-    public interface IConfigurationCacheManager
-    {
-        Task<Result<Parameters>> GetCachedConfiguration();
-        void CacheConfiguration(Parameters parameters);
-        void InvalidateCache();
-        bool IsConfigurationCached();
-    }
+    Task<Result<Parameters>> GetCachedConfiguration();
+    void CacheConfiguration(Parameters parameters);
+    void InvalidateCache();
+    bool IsConfigurationCached();
 }

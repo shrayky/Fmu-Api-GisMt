@@ -25,9 +25,6 @@ public class CentralCallbackClient(
         DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
     };
 
-    /// <summary>
-    /// Передаёт пакет данных на callbackUrl.
-    /// </summary>
     public async Task<Result> Send(
         string callbackUrl,
         GisMtCallbackPayload payload,

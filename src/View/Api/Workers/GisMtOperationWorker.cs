@@ -10,9 +10,6 @@ public class GisMtOperationWorker(
     IGisMtOperationQueue queue,
     IServiceScopeFactory scopeFactory) : BackgroundService
 {
-    /// <summary>
-    /// Читает задания из очереди и выполняет их.
-    /// </summary>
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
         await foreach (var job in queue.ReadAllAsync(stoppingToken))

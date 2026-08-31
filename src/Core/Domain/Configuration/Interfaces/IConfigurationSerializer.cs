@@ -1,13 +1,10 @@
-﻿// Ignore Spelling: Serializer
+﻿using CSharpFunctionalExtensions;
 
-using CSharpFunctionalExtensions;
+namespace Domain.Configuration.Interfaces;
 
-namespace Domain.Configuration.Interfaces
+public interface IConfigurationSerializer
 {
-    public interface IConfigurationSerializer
-    {
-        Task<Result<Parameters>> DeserializeAsync(string json);
-        Task<Result<string>> SerializeAsync(Parameters parameters);
-        bool IsValidConfiguration(string json);
-    }
+    Task<Result<Parameters>> DeserializeAsync(string json);
+    Task<Result<string>> SerializeAsync(Parameters parameters);
+    bool IsValidConfiguration(string json);
 }

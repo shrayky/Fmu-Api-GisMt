@@ -18,9 +18,6 @@ public class GisMtOperationDispatcher(
     IGisMtDocumentsSyncService documentsSyncService,
     IGisMtCallbackClient callbackClient) : IGisMtOperationDispatcher
 {
-    /// <summary>
-    /// Запускает операцию по виду задания.
-    /// </summary>
     public async Task Execute(GisMtOperationJob job, CancellationToken cancellationToken)
     {
         try

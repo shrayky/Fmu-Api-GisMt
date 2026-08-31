@@ -19,15 +19,9 @@ public class GisMtOperationQueue : IGisMtOperationQueue
             SingleWriter = false
         });
 
-    /// <summary>
-    /// Ставит задание в очередь.
-    /// </summary>
     public ValueTask Enqueue(GisMtOperationJob job, CancellationToken cancellationToken = default)
         => _channel.Writer.WriteAsync(job, cancellationToken);
 
-    /// <summary>
-    /// Читает задания по мере поступления.
-    /// </summary>
     public IAsyncEnumerable<GisMtOperationJob> ReadAllAsync(CancellationToken cancellationToken)
         => _channel.Reader.ReadAllAsync(cancellationToken);
 }

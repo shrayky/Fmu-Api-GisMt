@@ -1,8 +1,7 @@
-﻿namespace Domain.Configuration.Interfaces
+﻿namespace Domain.Configuration.Interfaces;
+
+public interface IParametersService
 {
-    public interface IParametersService
-    {
-        Task<Parameters> Current();
-        Task<bool> Update(Parameters parameters);
-    }
+    Task<Parameters> Current();
+    Task<bool> Update(Parameters parameters);
 }

@@ -16,9 +16,6 @@ public class GisMtProductGroupsService(
     IGisMtParticipantsClient participantsClient,
     IGisMtCallbackClient callbackClient) : IGisMtProductGroupsService
 {
-    /// <summary>
-    /// Загружает товарные группы и отправляет их в Central.
-    /// </summary>
     public async Task<Result> Refresh(GisMtOperationJob job, CancellationToken cancellationToken = default)
     {
         try
@@ -55,9 +52,6 @@ public class GisMtProductGroupsService(
         }
     }
 
-    /// <summary>
-    /// Загружает товарные группы без callback.
-    /// </summary>
     public async Task<Result<IReadOnlyList<string>>> LoadGroups(
         string token,
         string inn,

@@ -1,11 +1,10 @@
 ﻿using CSharpFunctionalExtensions;
 
-namespace Domain.Configuration.Interfaces
+namespace Domain.Configuration.Interfaces;
+
+public interface IConfigurationMigrationService
 {
-    public interface IConfigurationMigrationService
-    {
-        Task<Parameters> MigrateConfiguration(Parameters parameters);
-        bool IsMigrationRequired(Parameters parameters);
-        Task<Result<bool>> ValidateConfiguration(Parameters parameters);
-    }
+    Task<Parameters> MigrateConfiguration(Parameters parameters);
+    bool IsMigrationRequired(Parameters parameters);
+    Task<Result<bool>> ValidateConfiguration(Parameters parameters);
 }
