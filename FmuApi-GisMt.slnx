@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/core/">
+    <Project Path="src/Core/Application/Application.csproj" Id="010aac17-03a7-4cde-a60e-faf7efb77ba6" />
+    <Project Path="src/Core/Domain/Domain.csproj" Id="c712f9e5-c703-4a3f-bd4a-35eed5749d6a" />
+    <Project Path="src/Core/Shared/Shared.csproj" />
+  </Folder>
+  <Folder Name="/src/infrastructure/">
+    <Project Path="src/Infrastructure/CentralCallback/CentralCallback.csproj" />
+    <Project Path="src/Infrastructure/Configuration/Configuration.csproj" />
+    <Project Path="src/Infrastructure/Logger/Logger.csproj" />
+    <Project Path="src/Infrastructure/TrueApi/TrueApi.csproj" />
+  </Folder>
+  <Folder Name="/src/view/">
+    <Project Path="src/View/Api/Api.csproj" />
+  </Folder>
+</Solution>
